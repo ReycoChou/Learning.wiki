@@ -5,6 +5,8 @@ Welcome to the Learning wiki!
 [final，finally和finalize](https://www.nowcoder.com/profile/531621328/note/detail/343116?noteType=0)<br>
 [Java中几种对象的理解](https://blog.csdn.net/weixin_40288381/article/details/88854187)<br>
 [final,static,this,super关键字总结](https://blog.csdn.net/weixin_40288381/article/details/88960274)<br>
+[Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
+[String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
 ***
 ### IO
 [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
@@ -18,14 +20,30 @@ Welcome to the Learning wiki!
 [Java集合框架常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88969702)<br>
 
 #### Reyco的死磕容器源码系列(略显粗糙)
-1.[死磕List](https://blog.csdn.net/weixin_40288381/article/details/86929446)<br>
-2.[死磕Vector](https://blog.csdn.net/weixin_40288381/article/details/86917212)<br>
-3.[死磕HashTable](https://blog.csdn.net/weixin_40288381/article/details/86915387)<br>
-4.[死磕HashSet](https://blog.csdn.net/weixin_40288381/article/details/86913501)<br>
-5.[死磕HashMap](https://blog.csdn.net/weixin_40288381/article/details/86909874)<br>
-6.[死磕LinkedList](https://blog.csdn.net/weixin_40288381/article/details/86895924)<br>
-7.[死磕ArrayList](https://blog.csdn.net/weixin_40288381/article/details/86892689)<br>
+1. [死磕List](https://blog.csdn.net/weixin_40288381/article/details/86929446)<br>
+2. [死磕Vector](https://blog.csdn.net/weixin_40288381/article/details/86917212)<br>
+3. [死磕HashTable](https://blog.csdn.net/weixin_40288381/article/details/86915387)<br>
+4. [死磕HashSet](https://blog.csdn.net/weixin_40288381/article/details/86913501)<br>
+5. [死磕HashMap](https://blog.csdn.net/weixin_40288381/article/details/86909874)<br>
+6. [死磕LinkedList](https://blog.csdn.net/weixin_40288381/article/details/86895924)<br>
+7. [死磕ArrayList](https://blog.csdn.net/weixin_40288381/article/details/86892689)<br>
 
+#### 容器相关工具类
+[Collections工具类和Arrays工具类常见方法](https://blog.csdn.net/weixin_40288381/article/details/88960005)<br>
+***
+
+#### 枚举
+[深入剖析枚举类](https://blog.csdn.net/weixin_40288381/article/details/86844165)<br>
+
+#### 异常
+[异常](https://blog.csdn.net/weixin_40288381/article/details/86830626)<br>
+
+#### 泛型
+[泛型](https://blog.csdn.net/weixin_40288381/article/details/86772192)<br>
+
+#### 其他
+[代码块](https://blog.csdn.net/weixin_40288381/article/details/86843342)
+[接口和抽象类](https://www.nowcoder.com/profile/531621328/note/detail/343105?noteType=0)
 
 
 
