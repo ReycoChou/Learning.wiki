@@ -63,6 +63,7 @@ Welcome to the Learning wiki!
 2. [HTTP跨域请求](https://blog.csdn.net/weixin_40288381/article/details/88392253)<br>
 3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
 4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
+5. [Cookie中的Path和Domain属性](https://blog.csdn.net/weixin_40288381/article/details/88930222)<br>
 
 ### JSON
 [Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
