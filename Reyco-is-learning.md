@@ -7,8 +7,7 @@ Welcome to the Learning wiki!
 [final,static,this,super关键字总结](https://blog.csdn.net/weixin_40288381/article/details/88960274)<br>
 [Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
 [String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
-***
-***
+
 
 ### IO
 [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
@@ -16,7 +15,7 @@ Welcome to the Learning wiki!
 [IO的进阶知识](https://blog.csdn.net/weixin_40288381/article/details/88599473)
 #### NIO相关知识
 [NIO](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
-***
+
 ### 容器
 [集合框架必问面试题](https://blog.csdn.net/weixin_40288381/article/details/88962864)<br>
 [Java集合框架常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88969702)<br>
@@ -32,7 +31,7 @@ Welcome to the Learning wiki!
 
 #### 容器相关工具类
 [Collections工具类和Arrays工具类常见方法](https://blog.csdn.net/weixin_40288381/article/details/88960005)<br>
-***
+
 
 #### 枚举
 [深入剖析枚举类](https://blog.csdn.net/weixin_40288381/article/details/86844165)<br>
@@ -46,7 +45,7 @@ Welcome to the Learning wiki!
 #### 其他
 [代码块](https://blog.csdn.net/weixin_40288381/article/details/86843342)<br>
 [接口和抽象类](https://www.nowcoder.com/profile/531621328/note/detail/343105?noteType=0)<br>
-***
+
 # Web基础
 [J2EE基础知识](https://blog.csdn.net/weixin_40288381/article/details/88959515)<br>
 
@@ -63,6 +62,26 @@ Welcome to the Learning wiki!
 2. [HTTP跨域请求](https://blog.csdn.net/weixin_40288381/article/details/88392253)<br>
 3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
 4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
+
+
+# 网络编程
+
+### Socket
+1. [初探Socket](https://blog.csdn.net/weixin_40288381/article/details/88605190)<br>
+2. [Socket-UDP](https://blog.csdn.net/weixin_40288381/article/details/88613774)<br>
+3. [Socket-TCP](https://blog.csdn.net/weixin_40288381/article/details/88617363)<br>
+
+
+# 设计模式
+1. [UML入门](https://blog.csdn.net/weixin_40288381/article/details/87988979)<br>
+2. [单例模式](https://blog.csdn.net/weixin_40288381/article/details/87350275)<br>
+3. [工厂](https://blog.csdn.net/weixin_40288381/article/details/87994948)<br>
+4. [建造者设计模式](https://blog.csdn.net/weixin_40288381/article/details/88226792)<br>
+5. [原型模型](https://blog.csdn.net/weixin_40288381/article/details/88236272)<br>
+6. [外观模式](https://blog.csdn.net/weixin_40288381/article/details/88236770)<br>
+7. [装饰者模式](https://blog.csdn.net/weixin_40288381/article/details/88315312)<br>
+8. [适配器模式](https://blog.csdn.net/weixin_40288381/article/details/88338824)<br>
+9. [责任链模式](https://blog.csdn.net/weixin_40288381/article/details/88733294)<br>
 
 
 
@@ -151,7 +170,7 @@ Welcome to the Learning wiki!
 
 //...未完待续
 
-***
+
 
 ### Redis
 
