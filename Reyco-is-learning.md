@@ -42,8 +42,32 @@ Welcome to the Learning wiki!
 [泛型](https://blog.csdn.net/weixin_40288381/article/details/86772192)<br>
 
 #### 其他
-[代码块](https://blog.csdn.net/weixin_40288381/article/details/86843342)
-[接口和抽象类](https://www.nowcoder.com/profile/531621328/note/detail/343105?noteType=0)
+[代码块](https://blog.csdn.net/weixin_40288381/article/details/86843342)<br>
+[接口和抽象类](https://www.nowcoder.com/profile/531621328/note/detail/343105?noteType=0)<br>
+***
+# Web基础
+[J2EE基础知识](https://blog.csdn.net/weixin_40288381/article/details/88959515)<br>
+
+### Tomcat
+[Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
+[Tomcat+Nginx搭建负载均衡集群](https://blog.csdn.net/weixin_40288381/article/details/88911467)<br>
+
+### HTTP
+1. [HTTP协议基础](https://blog.csdn.net/weixin_40288381/article/details/88384375)<br>
+2. [HTTP跨域请求](https://blog.csdn.net/weixin_40288381/article/details/88392253)<br>
+3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
+4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
+
+***
+
+# 数据库及非关系型数据库
+
+
+
+
+
+
+
 
 
 
