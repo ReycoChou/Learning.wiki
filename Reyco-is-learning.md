@@ -62,11 +62,18 @@ Welcome to the Learning wiki!
 
 # 数据库及非关系型数据库
 
+
+***
 ### MySQL
 
 [事务ACID与隔离级别](https://blog.csdn.net/weixin_40288381/article/details/88298022)<br>
 [MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
 [变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
+
+##### MySQL引擎
+
+//...未完待续
+
 ##### MySQL优化
 1. [架构简介及JOIN理论](https://blog.csdn.net/weixin_40288381/article/details/87916108)<br>
 2. [索引简介](https://blog.csdn.net/weixin_40288381/article/details/87923324)<br>
@@ -75,6 +82,31 @@ Welcome to the Learning wiki!
 5. [索引失效](https://blog.csdn.net/weixin_40288381/article/details/87948501)<br>
 6. [查询截取分析](https://blog.csdn.net/weixin_40288381/article/details/87950603)<br>
 7. [数据库锁](https://blog.csdn.net/weixin_40288381/article/details/87971418)<br>
+
+##### 索引的数据结构详解
+
+//...未完待续
+
+***
+
+### Redis
+
+[Redis面试](https://blog.csdn.net/weixin_40288381/article/details/88991054)<br>
+##### Redis入门
+1. [NoSql入门概述](https://blog.csdn.net/weixin_40288381/article/details/88073545)<br>
+2. [初探Redis](https://blog.csdn.net/weixin_40288381/article/details/88077620)<br>
+3. [Redis持久化](https://blog.csdn.net/weixin_40288381/article/details/88085087)<br>
+4. [Redis事务](https://blog.csdn.net/weixin_40288381/article/details/88087113)<br>
+5. [Redis主从复制](https://blog.csdn.net/weixin_40288381/article/details/88088892)<br>
+
+
+##### Jedis
+[Jedis的基本使用](https://blog.csdn.net/weixin_40288381/article/details/88926592)<br>
+
+##### Redis分布式
+[Redis分布式入门](https://blog.csdn.net/weixin_40288381/article/details/88935920)<br>
+[Redis分布式锁](https://blog.csdn.net/weixin_40288381/article/details/88991275)<br>
+
 
 
 
