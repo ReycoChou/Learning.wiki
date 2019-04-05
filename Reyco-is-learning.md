@@ -58,12 +58,70 @@ Welcome to the Learning wiki!
 3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
 4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
 
-***
+
+
+# 多线程并发
+
+### 并发相关基础知识
+1. [synchronized知识](https://blog.csdn.net/weixin_40288381/article/details/86934843)<br>
+2. [volatile知识](https://blog.csdn.net/weixin_40288381/article/details/86983237)<br>
+3. [happens-before](https://blog.csdn.net/weixin_40288381/article/details/86984473)<br>
+4. [重排序](https://blog.csdn.net/weixin_40288381/article/details/87001632)<br>
+5. [JMM内存模型](https://blog.csdn.net/weixin_40288381/article/details/87006131)<br>
+
+### 入门多线程
+1. [从创建线程开始](https://blog.csdn.net/weixin_40288381/article/details/87099582)<br>
+2. [深入理解Thread构造函数](https://blog.csdn.net/weixin_40288381/article/details/87113602)<br>
+3. [入门多线程](https://blog.csdn.net/weixin_40288381/article/details/87117814)<br>
+4. [线程安全与数据同步](https://blog.csdn.net/weixin_40288381/article/details/87181385)<br>
+5. [捕获线程运行期间的异常](https://blog.csdn.net/weixin_40288381/article/details/87212369)<br>
+6. [自定义线程池](https://blog.csdn.net/weixin_40288381/article/details/87309929)<br>
+
+
+### 线程相关设计模式
+
+1. [单线程执行设计模式](https://blog.csdn.net/weixin_40288381/article/details/87385558)<br>
+2. [多线程读写锁分离设计模式](https://blog.csdn.net/weixin_40288381/article/details/87393252)<br>
+3. [多线程不可变对象设计模式](https://blog.csdn.net/weixin_40288381/article/details/87396284)<br>
+4. [多线程Future设计模式](https://blog.csdn.net/weixin_40288381/article/details/87396548)<br>
+5. [Guarded-Suspension设计模式](https://blog.csdn.net/weixin_40288381/article/details/87438702)<br>
+6. [ThreadLocal](https://blog.csdn.net/weixin_40288381/article/details/87451883)<br>
+7. [多线程运行上下文设计模式](https://blog.csdn.net/weixin_40288381/article/details/87471122)<br>
+8. [多线程Balking设计模式](https://blog.csdn.net/weixin_40288381/article/details/87473127)<br>
+9. [多线程Count Down设计模式](https://blog.csdn.net/weixin_40288381/article/details/87474970)<br>
+10. [多线程Pre-Message设计模式](https://blog.csdn.net/weixin_40288381/article/details/87476761)<br>
+11. [多线程Worker Thread设计模式](https://blog.csdn.net/weixin_40288381/article/details/87483140)<br>
+
+### JUC
+1. [初试JUC](https://blog.csdn.net/weixin_40288381/article/details/88239765)<br>
+2. [Atomic和CAS](https://blog.csdn.net/weixin_40288381/article/details/87632184)<br>
+3. [从CountDownLatch学习AQS](https://blog.csdn.net/weixin_40288381/article/details/87693470)<br>
+4. [深入剖析AQS](https://blog.csdn.net/weixin_40288381/article/details/87706779)<br>
+5. [ReentrantLock](https://blog.csdn.net/weixin_40288381/article/details/88244788)<br>
+6. [ReentrantReadWriteLock](https://blog.csdn.net/weixin_40288381/article/details/88294234)<br>
+7. [Semaphore信号量](https://blog.csdn.net/weixin_40288381/article/details/88311335)<br>
+8. [Executors框架](https://blog.csdn.net/weixin_40288381/article/details/88321741)<br>
+9. [ThreadPoolExecutor](https://blog.csdn.net/weixin_40288381/article/details/88322659)<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # 数据库及非关系型数据库
 
 
-***
+
 ### MySQL
 
 [事务ACID与隔离级别](https://blog.csdn.net/weixin_40288381/article/details/88298022)<br>
