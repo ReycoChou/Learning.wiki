@@ -5,12 +5,28 @@ Welcome to the Learning wiki!
 [final，finally和finalize](https://www.nowcoder.com/profile/531621328/note/detail/343116?noteType=0)<br>
 [Java中几种对象的理解](https://blog.csdn.net/weixin_40288381/article/details/88854187)<br>
 [final,static,this,super关键字总结](https://blog.csdn.net/weixin_40288381/article/details/88960274)<br>
+***
 ### IO
 [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
 [初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
 [IO的进阶知识](https://blog.csdn.net/weixin_40288381/article/details/88599473)
 #### NIO相关知识
 [NIO](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
+***
+### 容器
+[集合框架必问面试题](https://blog.csdn.net/weixin_40288381/article/details/88962864)<br>
+[Java集合框架常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88969702)<br>
+
+#### Reyco的死磕容器源码系列(略显粗糙)
+1.[死磕List](https://blog.csdn.net/weixin_40288381/article/details/86929446)<br>
+2.[死磕Vector](https://blog.csdn.net/weixin_40288381/article/details/86917212)<br>
+3.[死磕HashTable](https://blog.csdn.net/weixin_40288381/article/details/86915387)<br>
+4.[死磕HashSet](https://blog.csdn.net/weixin_40288381/article/details/86913501)<br>
+5.[死磕HashMap](https://blog.csdn.net/weixin_40288381/article/details/86909874)<br>
+6.[死磕LinkedList](https://blog.csdn.net/weixin_40288381/article/details/86895924)<br>
+7.[死磕ArrayList](https://blog.csdn.net/weixin_40288381/article/details/86892689)<br>
+
+
 
 
 
