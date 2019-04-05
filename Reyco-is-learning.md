@@ -63,6 +63,13 @@ Welcome to the Learning wiki!
 3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
 4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
 
+### JSON
+[Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
+
+# 计算机网络
+[计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
+[计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
+//...未完待续
 
 # 网络编程
 
@@ -70,6 +77,11 @@ Welcome to the Learning wiki!
 1. [初探Socket](https://blog.csdn.net/weixin_40288381/article/details/88605190)<br>
 2. [Socket-UDP](https://blog.csdn.net/weixin_40288381/article/details/88613774)<br>
 3. [Socket-TCP](https://blog.csdn.net/weixin_40288381/article/details/88617363)<br>
+
+
+### JMS
+//...未完待续
+[ActiveMQ](https://blog.csdn.net/weixin_40288381/article/details/88761147)<br>
 
 
 # 设计模式
@@ -214,6 +226,19 @@ Welcome to the Learning wiki!
 # 算法
 //...未完待续
 
+1. [排序](https://blog.csdn.net/weixin_40288381/article/details/87801460)<br>
+2. [递归行为的实质](https://blog.csdn.net/weixin_40288381/article/details/87865014)<br>
+3. [归并排序解决小和问题](https://blog.csdn.net/weixin_40288381/article/details/87865551)<br>
+
+
+
+
+# JVM
+
+### 类加载
+1. [类的加载过程](https://blog.csdn.net/weixin_40288381/article/details/87539975)<br>
+2. [JVM类加载器](https://blog.csdn.net/weixin_40288381/article/details/87559408)<br>
+
 
 # Spring
 
@@ -264,9 +289,28 @@ Welcome to the Learning wiki!
 ### SpringMVC源码剖析
 //...未完待续
 
+# SpringBoot
+
+### SpringBoot入门
+1. [初探SpringBoot](https://blog.csdn.net/weixin_40288381/article/details/88768203)<br>
+2. [日志](https://blog.csdn.net/weixin_40288381/article/details/88773799)<br>
+//...未完待续
 
 
+# Lombok
+[Lombok](https://blog.csdn.net/weixin_40288381/article/details/88904216)<br>
 
+# Linux
+
+[后端程序员必备的Linux基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976819)<br>
+[浅谈Linux](https://blog.csdn.net/weixin_40288381/article/details/88626185)<br>
+[Shell编程入门](https://blog.csdn.net/weixin_40288381/article/details/88989574)<br>
+
+# 版本管理工具
+
+### Maven
+[Maven入门](https://blog.csdn.net/weixin_40288381/article/details/88133606)<br>
+[Maven环境隔离](https://blog.csdn.net/weixin_40288381/article/details/88907230)<br>
 
 
 
