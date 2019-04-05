@@ -62,6 +62,22 @@ Welcome to the Learning wiki!
 
 # 数据库及非关系型数据库
 
+### MySQL
+
+[事务ACID与隔离级别](https://blog.csdn.net/weixin_40288381/article/details/88298022)<br>
+[MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
+[变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
+##### MySQL优化
+1. [架构简介及JOIN理论](https://blog.csdn.net/weixin_40288381/article/details/87916108)<br>
+2. [索引简介](https://blog.csdn.net/weixin_40288381/article/details/87923324)<br>
+3. [性能分析](https://blog.csdn.net/weixin_40288381/article/details/87926154)<br>
+4. [索引优化](https://blog.csdn.net/weixin_40288381/article/details/87935032)<br>
+5. [索引失效](https://blog.csdn.net/weixin_40288381/article/details/87948501)<br>
+6. [查询截取分析](https://blog.csdn.net/weixin_40288381/article/details/87950603)<br>
+7. [数据库锁](https://blog.csdn.net/weixin_40288381/article/details/87971418)<br>
+
+
+
 
 
 
