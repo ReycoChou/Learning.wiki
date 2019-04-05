@@ -8,6 +8,8 @@ Welcome to the Learning wiki!
 [Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
 [String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
 ***
+***
+
 ### IO
 [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
 [初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
@@ -47,6 +49,10 @@ Welcome to the Learning wiki!
 ***
 # Web基础
 [J2EE基础知识](https://blog.csdn.net/weixin_40288381/article/details/88959515)<br>
+
+### Servlet及Jsp
+//...未完待续
+
 
 ### Tomcat
 [Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
@@ -166,6 +172,78 @@ Welcome to the Learning wiki!
 [Redis分布式锁](https://blog.csdn.net/weixin_40288381/article/details/88991275)<br>
 
 
+# 中间件
+
+//...未完待续
+### Nginx
+[Nginx负载均衡](https://blog.csdn.net/weixin_40288381/article/details/88928220)<br>
+
+
+# 数据结构
+
+//...未完待续
+
+### 栈
+
+### 队列
+
+### 树
+
+### 图
+
+
+# 算法
+//...未完待续
+
+
+# Spring
+
+[Spring面试整理](https://blog.csdn.net/weixin_40288381/article/details/89005351)<br>
+### Spring入门
+[初探Spring](https://blog.csdn.net/weixin_40288381/article/details/88756041)<br>
+[自己动手实现Spring IOC](https://blog.csdn.net/weixin_40288381/article/details/88999019)<br>
+[自己动手实现Spring AOP](https://blog.csdn.net/weixin_40288381/article/details/89004377)<br>
+
+
+//...未完待续
+
+
+# MyBatis
+
+### MyBatis入门
+1. [初探MyBatis](https://blog.csdn.net/weixin_40288381/article/details/88423872)<br>
+2. [全局配置文件](https://blog.csdn.net/weixin_40288381/article/details/88529190)<br>
+3. [映射文件](https://blog.csdn.net/weixin_40288381/article/details/88533471)<br>
+4. [动态SQL](https://blog.csdn.net/weixin_40288381/article/details/88549493)<br>
+5. [缓存机制](https://blog.csdn.net/weixin_40288381/article/details/88552063)<br>
+
+
+### MyBatis部分原理
+1. [MyBatis相关API](https://blog.csdn.net/weixin_40288381/article/details/88562167)<br>
+2. [SqlSessionFactory初始化](https://blog.csdn.net/weixin_40288381/article/details/88563838)<br>
+3. [SqlSession初始化](https://blog.csdn.net/weixin_40288381/article/details/88564112)<br>
+4. [getMapper如何获取到接口的代理对象](https://blog.csdn.net/weixin_40288381/article/details/88566168)<br>
+5. [查询实现原理](https://blog.csdn.net/weixin_40288381/article/details/88582392)<br>
+
+### MyBatis插件
+1. [插件如何开发](https://blog.csdn.net/weixin_40288381/article/details/88662353)<br>
+2. [分页插件](https://blog.csdn.net/weixin_40288381/article/details/88847516)<br>
+3. [逆向工程](https://blog.csdn.net/weixin_40288381/article/details/88855201)<br>
+
+//...未完待续
+
+# SpringMVC
+
+### SpringMVC入门
+1. [初探SpringMVC](https://blog.csdn.net/weixin_40288381/article/details/88682910)<br>
+2. [ModelAttribute](https://blog.csdn.net/weixin_40288381/article/details/88691625)<br>
+3. [视图](https://blog.csdn.net/weixin_40288381/article/details/88694995)<br>
+4. [数据绑定](https://blog.csdn.net/weixin_40288381/article/details/88703842)<br>
+5. [拦截器及异常处理](https://blog.csdn.net/weixin_40288381/article/details/88726679)<br>
+
+
+### SpringMVC源码剖析
+//...未完待续
 
 
 
@@ -184,3 +262,11 @@ Welcome to the Learning wiki!
 
 
 
+
+
+
+
+
+
+
+***
