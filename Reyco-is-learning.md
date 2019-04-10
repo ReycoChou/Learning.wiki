@@ -227,7 +227,7 @@ Welcome to the Learning wiki!
 
 
 # 算法
-`[《算法》答案总结](https://github.com/jimmysuncpt/Algorithms)`<br>
+[《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
 [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
 //...未完待续
 
