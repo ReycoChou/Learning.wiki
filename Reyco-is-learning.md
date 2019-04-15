@@ -336,7 +336,7 @@ Welcome to the Learning wiki!
 
 ### Git
 [IDEA下连接Git](https://blog.csdn.net/idomyway/article/details/81877303)<br>
-
+[Linux下升级Git版本](https://blog.csdn.net/qq_33350186/article/details/70336344)<br>
 
 # 书单
 [书单来源](https://juejin.im/post/59c2f3e16fb9a00a600f6a5c)<br>
