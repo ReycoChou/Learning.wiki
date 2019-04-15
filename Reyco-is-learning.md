@@ -89,7 +89,7 @@ Welcome to the Learning wiki!
 3. [Socket-TCP](https://blog.csdn.net/weixin_40288381/article/details/88617363)<br>
 
 
-### JMS
+### JMS-消息队列
 //...未完待续
 [ActiveMQ](https://blog.csdn.net/weixin_40288381/article/details/88761147)<br>
 
