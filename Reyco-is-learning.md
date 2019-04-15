@@ -53,10 +53,6 @@ Welcome to the Learning wiki!
 //...未完待续
 
 
-### Tomcat
-[Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
-[Tomcat+Nginx搭建负载均衡集群](https://blog.csdn.net/weixin_40288381/article/details/88911467)<br>
-[Tomcat优化相关](https://blog.csdn.net/weixin_40288381/article/details/89051195)<br>
 
 ### HTTP
 1. [HTTP协议基础](https://blog.csdn.net/weixin_40288381/article/details/88384375)<br>
@@ -223,7 +219,31 @@ Welcome to the Learning wiki!
 ##### Nginx
 [Nginx负载均衡](https://blog.csdn.net/weixin_40288381/article/details/88928220)<br>
 
+##### Tomcat
+[Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
+[Tomcat+Nginx搭建负载均衡集群](https://blog.csdn.net/weixin_40288381/article/details/88911467)<br>
+[Tomcat优化相关](https://blog.csdn.net/weixin_40288381/article/details/89051195)<br>
+[强烈推荐-四张图带你了解Tomcat系统架构--让面试官颤抖的Tomcat回答系列！](https://blog.csdn.net/xlgen157387/article/details/79006434)<br>
+[TOMCAT原理详解及请求过程](https://www.cnblogs.com/hggen/p/6264475.html)<br>
+[https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/](https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/)<br>
+
+
+
 ### 缓存
+
+##### 缓存失效策略
+当缓存需要被清理时，需要使用某种淘汰算法来决定清理掉哪些数据，常用淘汰算法：
+1. FIFO: 判断被存储的时间，离目前最远的数据优先被淘汰
+2. LRU: Least Recently Used，最近最少使用，判断最近被使用的时间，离目前最远的数据优先被淘汰
+3. LFU：Least Frequently Used: 最不经常使用，在一段时间内，数据被使用次数最少的，优先被淘汰
+
+##### 本地缓存
+- [HashMap及Diy实现本地缓存](https://blog.csdn.net/weixin_40288381/article/details/89323804)<br>
+- [EnCache本地缓存](https://coderxing.gitbooks.io/architecture-evolution/di-er-pian-ff1a-feng-kuang-yuan-shi-ren/42-xing-neng-zhi-ben-di-huan-cun/421-ying-yong-ceng-ben-di-huan-cun/4212-ehcache.html)<br>
+   - 堆内，堆外，磁盘三级缓存<br>
+   - 可按照缓存空间容量进行设置<br>
+   - 按照时间，次数等过期策略<br>
+
 
 
 # 数据结构
