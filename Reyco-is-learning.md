@@ -73,6 +73,14 @@ Welcome to the Learning wiki!
 [计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
 //...未完待续
 
+
+# 计算机原理
+
+### 缓存
+[缓存和伪共享问题](https://blog.csdn.net/weixin_40288381/article/details/89311425)<br>
+
+
+
 # 网络编程
 
 ### Socket
