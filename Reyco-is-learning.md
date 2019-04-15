@@ -91,6 +91,7 @@ Welcome to the Learning wiki!
 
 ### 消息队列
 //...未完待续<br>
+[来自知乎-关于消息队列的介绍](https://zhuanlan.zhihu.com/p/52773169)<br>
 [ActiveMQ](https://blog.csdn.net/weixin_40288381/article/details/88761147)<br>
 
 
