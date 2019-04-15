@@ -333,6 +333,8 @@ Welcome to the Learning wiki!
 [Maven入门](https://blog.csdn.net/weixin_40288381/article/details/88133606)<br>
 [Maven环境隔离](https://blog.csdn.net/weixin_40288381/article/details/88907230)<br>
 
+### Git
+[IDEA下连接Git](https://blog.csdn.net/idomyway/article/details/81877303)<br>
 
 
 # 书单
