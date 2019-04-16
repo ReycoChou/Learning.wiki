@@ -285,11 +285,15 @@ Welcome to the Learning wiki!
 # 数据结构
 
 
-//...未完待续
-
 ### 栈
 
 ### 队列
+- [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
+- [Java中队列](https://www.cnblogs.com/lemon-flm/p/7877898.html)<br>
+  - 非阻塞队列：ConcurrentLinkedQueue(无界线程安全)，采用CAS机制（compareAndSwapObject原子操作）
+  - 阻塞队列：ArrayBlockingQueue(有界)、LinkedBlockingQueue（无界）、DelayQueue、PriorityBlockingQueue，采用锁机制；使用 ReentrantLock 锁
+
+- [LinkedList，ConcurrentLinkedQueue，LinkedBlockingQueue对比分析](https://www.cnblogs.com/mantu/p/5802393.html)<br>
 
 ### 树
 
@@ -297,10 +301,15 @@ Welcome to the Learning wiki!
 - [二叉树的基本实现](https://blog.csdn.net/weixin_40288381/article/details/89344491)<br>
 
 #### 完全二叉树
+叶节点只能出现在最下层和次下层，并且最下面一层的结点都集中在该层最左边的若干位置的二叉树
 - [完全二叉树](https://blog.csdn.net/weixin_40288381/article/details/89344875)<br>
 
+#### 平衡二叉树
+左右两个子树的高度差的绝对值不超过1，并且左右两个子树都是一棵平衡二叉树。为了防止极端数据下，二叉树退化成链表，实现平衡二叉树进行树的平衡。
+- [浅谈数据结构-平衡二叉树](http://www.cnblogs.com/polly333/p/4798944.html)<br>
 
 ### 图
+
 
 ### 哈希
 - [哈希冲突解决](https://blog.csdn.net/weixin_40288381/article/details/89331717)<br>
