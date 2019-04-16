@@ -176,7 +176,7 @@ Welcome to the Learning wiki!
 
 //...未完待续
 
-##### MySQL优化
+#### MySQL优化
 1. [架构简介及JOIN理论](https://blog.csdn.net/weixin_40288381/article/details/87916108)<br>
 2. [索引简介](https://blog.csdn.net/weixin_40288381/article/details/87923324)<br>
 3. [性能分析](https://blog.csdn.net/weixin_40288381/article/details/87926154)<br>
@@ -185,7 +185,7 @@ Welcome to the Learning wiki!
 6. [查询截取分析](https://blog.csdn.net/weixin_40288381/article/details/87950603)<br>
 7. [数据库锁](https://blog.csdn.net/weixin_40288381/article/details/87971418)<br>
 
-##### 索引的数据结构详解
+#### 索引的数据结构详解
 
 //...未完待续
 
@@ -194,7 +194,7 @@ Welcome to the Learning wiki!
 ### Redis
 
 - [Redis面试](https://blog.csdn.net/weixin_40288381/article/details/88991054)<br>
-##### Redis入门
+#### Redis入门
 1. [NoSql入门概述](https://blog.csdn.net/weixin_40288381/article/details/88073545)<br>
 2. [初探Redis](https://blog.csdn.net/weixin_40288381/article/details/88077620)<br>
 3. [Redis持久化](https://blog.csdn.net/weixin_40288381/article/details/88085087)<br>
@@ -202,10 +202,10 @@ Welcome to the Learning wiki!
 5. [Redis主从复制](https://blog.csdn.net/weixin_40288381/article/details/88088892)<br>
 
 
-##### Jedis
+#### Jedis
 - [Jedis的基本使用](https://blog.csdn.net/weixin_40288381/article/details/88926592)<br>
 
-##### Redis分布式
+#### Redis分布式
 - [Redis分布式入门](https://blog.csdn.net/weixin_40288381/article/details/88935920)<br>
 - [Redis分布式锁](https://blog.csdn.net/weixin_40288381/article/details/88991275)<br>
 
@@ -216,10 +216,10 @@ Welcome to the Learning wiki!
 
 
 ### Web Server
-##### Nginx
+#### Nginx
 - [Nginx负载均衡](https://blog.csdn.net/weixin_40288381/article/details/88928220)<br>
 
-##### Tomcat
+#### Tomcat
 - [Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
 - [Tomcat+Nginx搭建负载均衡集群](https://blog.csdn.net/weixin_40288381/article/details/88911467)<br>
 - [Tomcat优化相关](https://blog.csdn.net/weixin_40288381/article/details/89051195)<br>
@@ -231,18 +231,34 @@ Welcome to the Learning wiki!
 
 ### 缓存
 
-##### 缓存失效策略
+#### 缓存失效策略
 当缓存需要被清理时，需要使用某种淘汰算法来决定清理掉哪些数据，常用淘汰算法：
 1. FIFO: 判断被存储的时间，离目前最远的数据优先被淘汰
 2. LRU: Least Recently Used，最近最少使用，判断最近被使用的时间，离目前最远的数据优先被淘汰
 3. LFU：Least Frequently Used: 最不经常使用，在一段时间内，数据被使用次数最少的，优先被淘汰
 
-##### 本地缓存
+#### 本地缓存
 - [HashMap及Diy实现本地缓存](https://blog.csdn.net/weixin_40288381/article/details/89323804)<br>
 - [EnCache本地缓存](https://coderxing.gitbooks.io/architecture-evolution/di-er-pian-ff1a-feng-kuang-yuan-shi-ren/42-xing-neng-zhi-ben-di-huan-cun/421-ying-yong-ceng-ben-di-huan-cun/4212-ehcache.html)<br>
    - 堆内，堆外，磁盘三级缓存<br>
    - 可按照缓存空间容量进行设置<br>
    - 按照时间，次数等过期策略<br>
+- [Guava缓存](https://coderxing.gitbooks.io/architecture-evolution/di-er-pian-ff1a-feng-kuang-yuan-shi-ren/42-xing-neng-zhi-ben-di-huan-cun/421-ying-yong-ceng-ben-di-huan-cun/4213-guava-cache.html)<br>
+- [Nginx本地缓存](https://coderxing.gitbooks.io/architecture-evolution/di-er-pian-ff1a-feng-kuang-yuan-shi-ren/42-xing-neng-zhi-ben-di-huan-cun/422-fu-wu-duan-ben-di-huan-cun/nginx-ben-di-huan-cun.html)<br>
+
+#### 客户端缓存
+//TODO
+
+#### 服务端缓存
+##### Web缓存
+//TODO
+
+##### Memcacheed
+
+
+
+
+
 
 
 
