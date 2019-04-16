@@ -296,7 +296,8 @@ Welcome to the Learning wiki!
 ### 图
 
 ### 哈希
-[哈希冲突解决](https://blog.csdn.net/weixin_40288381/article/details/89331717)<br>
+- [哈希冲突解决](https://blog.csdn.net/weixin_40288381/article/details/89331717)<br>
+- [哈希表等概率情况下查找成功和查找不成功的平均查找长度的计算](https://blog.csdn.net/qq_26941173/article/details/52420043)<br>
 
 # 算法
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
