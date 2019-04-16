@@ -2,23 +2,23 @@ Welcome to the Learning wiki!
 # Java基础
 - [Java面试基础知识总结](https://blog.csdn.net/weixin_40288381/article/details/88958993)<br>
 - [多态](https://www.nowcoder.com/profile/531621328/note/detail/343125?noteType=0)<br>
-[final，finally和finalize](https://www.nowcoder.com/profile/531621328/note/detail/343116?noteType=0)<br>
-[Java中几种对象的理解](https://blog.csdn.net/weixin_40288381/article/details/88854187)<br>
-[final,static,this,super关键字总结](https://blog.csdn.net/weixin_40288381/article/details/88960274)<br>
-[Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
-[String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
+- [final，finally和finalize](https://www.nowcoder.com/profile/531621328/note/detail/343116?noteType=0)<br>
+- [Java中几种对象的理解](https://blog.csdn.net/weixin_40288381/article/details/88854187)<br>
+- [final,static,this,super关键字总结](https://blog.csdn.net/weixin_40288381/article/details/88960274)<br>
+- [Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
+- [String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
 
 
 ### IO
-[深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
-[初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
-[IO的进阶知识](https://blog.csdn.net/weixin_40288381/article/details/88599473)
+- [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
+- [初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
+- [IO的进阶知识](https://blog.csdn.net/weixin_40288381/article/details/88599473)
 #### NIO相关知识
-[NIO](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
+- [NIO](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
 
 ### 容器
-[集合框架必问面试题](https://blog.csdn.net/weixin_40288381/article/details/88962864)<br>
-[Java集合框架常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88969702)<br>
+- [集合框架必问面试题](https://blog.csdn.net/weixin_40288381/article/details/88962864)<br>
+- [Java集合框架常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88969702)<br>
 
 #### Reyco的死磕容器源码系列(略显粗糙)
 1. [死磕List](https://blog.csdn.net/weixin_40288381/article/details/86929446)<br>
@@ -30,24 +30,24 @@ Welcome to the Learning wiki!
 7. [死磕ArrayList](https://blog.csdn.net/weixin_40288381/article/details/86892689)<br>
 
 #### 容器相关工具类
-[Collections工具类和Arrays工具类常见方法](https://blog.csdn.net/weixin_40288381/article/details/88960005)<br>
+- [Collections工具类和Arrays工具类常见方法](https://blog.csdn.net/weixin_40288381/article/details/88960005)<br>
 
 
 #### 枚举
-[深入剖析枚举类](https://blog.csdn.net/weixin_40288381/article/details/86844165)<br>
+- [深入剖析枚举类](https://blog.csdn.net/weixin_40288381/article/details/86844165)<br>
 
 #### 异常
-[异常](https://blog.csdn.net/weixin_40288381/article/details/86830626)<br>
+- [异常](https://blog.csdn.net/weixin_40288381/article/details/86830626)<br>
 
 #### 泛型
-[泛型](https://blog.csdn.net/weixin_40288381/article/details/86772192)<br>
+- [泛型](https://blog.csdn.net/weixin_40288381/article/details/86772192)<br>
 
 #### 其他
-[代码块](https://blog.csdn.net/weixin_40288381/article/details/86843342)<br>
-[接口和抽象类](https://www.nowcoder.com/profile/531621328/note/detail/343105?noteType=0)<br>
+- [代码块](https://blog.csdn.net/weixin_40288381/article/details/86843342)<br>
+- [接口和抽象类](https://www.nowcoder.com/profile/531621328/note/detail/343105?noteType=0)<br>
 
 # Web基础
-[J2EE基础知识](https://blog.csdn.net/weixin_40288381/article/details/88959515)<br>
+- [J2EE基础知识](https://blog.csdn.net/weixin_40288381/article/details/88959515)<br>
 
 ### Servlet及Jsp
 //...未完待续
@@ -62,18 +62,18 @@ Welcome to the Learning wiki!
 5. [Cookie中的Path和Domain属性](https://blog.csdn.net/weixin_40288381/article/details/88930222)<br>
 
 ### JSON
-[Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
+- [Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
 
 # 计算机网络
-[计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
-[计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
+- [计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
+- [计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
 //...未完待续
 
 
 # 计算机原理
 
 ### 缓存
-[缓存和伪共享问题](https://blog.csdn.net/weixin_40288381/article/details/89311425)<br>
+- [缓存和伪共享问题](https://blog.csdn.net/weixin_40288381/article/details/89311425)<br>
 
 
 
@@ -87,8 +87,8 @@ Welcome to the Learning wiki!
 
 ### 消息队列
 //...未完待续<br>
-[来自知乎-关于消息队列的介绍](https://zhuanlan.zhihu.com/p/52773169)<br>
-[ActiveMQ](https://blog.csdn.net/weixin_40288381/article/details/88761147)<br>
+- [来自知乎-关于消息队列的介绍](https://zhuanlan.zhihu.com/p/52773169)<br>
+- [ActiveMQ](https://blog.csdn.net/weixin_40288381/article/details/88761147)<br>
 
 
 # 设计模式
@@ -168,9 +168,9 @@ Welcome to the Learning wiki!
 
 ### MySQL
 
-[事务ACID与隔离级别](https://blog.csdn.net/weixin_40288381/article/details/88298022)<br>
-[MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
-[变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
+- [事务ACID与隔离级别](https://blog.csdn.net/weixin_40288381/article/details/88298022)<br>
+- [MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
+- [变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
 
 ##### MySQL引擎
 
@@ -193,7 +193,7 @@ Welcome to the Learning wiki!
 
 ### Redis
 
-[Redis面试](https://blog.csdn.net/weixin_40288381/article/details/88991054)<br>
+- [Redis面试](https://blog.csdn.net/weixin_40288381/article/details/88991054)<br>
 ##### Redis入门
 1. [NoSql入门概述](https://blog.csdn.net/weixin_40288381/article/details/88073545)<br>
 2. [初探Redis](https://blog.csdn.net/weixin_40288381/article/details/88077620)<br>
@@ -203,11 +203,11 @@ Welcome to the Learning wiki!
 
 
 ##### Jedis
-[Jedis的基本使用](https://blog.csdn.net/weixin_40288381/article/details/88926592)<br>
+- [Jedis的基本使用](https://blog.csdn.net/weixin_40288381/article/details/88926592)<br>
 
 ##### Redis分布式
-[Redis分布式入门](https://blog.csdn.net/weixin_40288381/article/details/88935920)<br>
-[Redis分布式锁](https://blog.csdn.net/weixin_40288381/article/details/88991275)<br>
+- [Redis分布式入门](https://blog.csdn.net/weixin_40288381/article/details/88935920)<br>
+- [Redis分布式锁](https://blog.csdn.net/weixin_40288381/article/details/88991275)<br>
 
 
 # 中间件
@@ -217,15 +217,15 @@ Welcome to the Learning wiki!
 
 ### Web Server
 ##### Nginx
-[Nginx负载均衡](https://blog.csdn.net/weixin_40288381/article/details/88928220)<br>
+- [Nginx负载均衡](https://blog.csdn.net/weixin_40288381/article/details/88928220)<br>
 
 ##### Tomcat
-[Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
-[Tomcat+Nginx搭建负载均衡集群](https://blog.csdn.net/weixin_40288381/article/details/88911467)<br>
-[Tomcat优化相关](https://blog.csdn.net/weixin_40288381/article/details/89051195)<br>
-[强烈推荐-四张图带你了解Tomcat系统架构--让面试官颤抖的Tomcat回答系列！](https://blog.csdn.net/xlgen157387/article/details/79006434)<br>
-[TOMCAT原理详解及请求过程](https://www.cnblogs.com/hggen/p/6264475.html)<br>
-[https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/](https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/)<br>
+- [Tomcat目录结构](https://blog.csdn.net/weixin_40288381/article/details/88584656)<br>
+- [Tomcat+Nginx搭建负载均衡集群](https://blog.csdn.net/weixin_40288381/article/details/88911467)<br>
+- [Tomcat优化相关](https://blog.csdn.net/weixin_40288381/article/details/89051195)<br>
+- [强烈推荐-四张图带你了解Tomcat系统架构--让面试官颤抖的Tomcat回答系列！](https://blog.csdn.net/xlgen157387/article/details/79006434)<br>
+- [TOMCAT原理详解及请求过程](https://www.cnblogs.com/hggen/p/6264475.html)<br>
+- [工作原理](https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/)<br>
 
 
 
@@ -281,11 +281,11 @@ Welcome to the Learning wiki!
 
 # Spring
 
-[Spring面试整理](https://blog.csdn.net/weixin_40288381/article/details/89005351)<br>
+- [Spring面试整理](https://blog.csdn.net/weixin_40288381/article/details/89005351)<br>
 ### Spring入门
 [初探Spring](https://blog.csdn.net/weixin_40288381/article/details/88756041)<br>
-[自己动手实现Spring IOC](https://blog.csdn.net/weixin_40288381/article/details/88999019)<br>
-[自己动手实现Spring AOP](https://blog.csdn.net/weixin_40288381/article/details/89004377)<br>
+- [自己动手实现Spring IOC](https://blog.csdn.net/weixin_40288381/article/details/88999019)<br>
+- [自己动手实现Spring AOP](https://blog.csdn.net/weixin_40288381/article/details/89004377)<br>
 
 
 //...未完待续
@@ -345,26 +345,26 @@ Welcome to the Learning wiki!
 
 
 # Lombok
-[Lombok](https://blog.csdn.net/weixin_40288381/article/details/88904216)<br>
+- [Lombok](https://blog.csdn.net/weixin_40288381/article/details/88904216)<br>
 
 # Linux
 
-[后端程序员必备的Linux基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976819)<br>
-[浅谈Linux](https://blog.csdn.net/weixin_40288381/article/details/88626185)<br>
-[Shell编程入门](https://blog.csdn.net/weixin_40288381/article/details/88989574)<br>
+- [后端程序员必备的Linux基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976819)<br>
+- [浅谈Linux](https://blog.csdn.net/weixin_40288381/article/details/88626185)<br>
+- [Shell编程入门](https://blog.csdn.net/weixin_40288381/article/details/88989574)<br>
 
 # 版本管理工具
 
 ### Maven
-[Maven入门](https://blog.csdn.net/weixin_40288381/article/details/88133606)<br>
-[Maven环境隔离](https://blog.csdn.net/weixin_40288381/article/details/88907230)<br>
+- [Maven入门](https://blog.csdn.net/weixin_40288381/article/details/88133606)<br>
+- [Maven环境隔离](https://blog.csdn.net/weixin_40288381/article/details/88907230)<br>
 
 ### Git
-[IDEA下连接Git](https://blog.csdn.net/idomyway/article/details/81877303)<br>
-[Linux下升级Git版本](https://blog.csdn.net/qq_33350186/article/details/70336344)<br>
+- [IDEA下连接Git](https://blog.csdn.net/idomyway/article/details/81877303)<br>
+- [Linux下升级Git版本](https://blog.csdn.net/qq_33350186/article/details/70336344)<br>
 
 # 书单
-[书单来源](https://juejin.im/post/59c2f3e16fb9a00a600f6a5c)<br>
+- [书单来源](https://juejin.im/post/59c2f3e16fb9a00a600f6a5c)<br>
 
 ### Java相关
 
