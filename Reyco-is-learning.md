@@ -54,12 +54,7 @@ Welcome to the Learning wiki!
 
 
 
-### HTTP
-1. [HTTP协议基础](https://blog.csdn.net/weixin_40288381/article/details/88384375)<br>
-2. [HTTP跨域请求](https://blog.csdn.net/weixin_40288381/article/details/88392253)<br>
-3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
-4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
-5. [Cookie中的Path和Domain属性](https://blog.csdn.net/weixin_40288381/article/details/88930222)<br>
+
 
 ### JSON
 - [Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
@@ -67,6 +62,31 @@ Welcome to the Learning wiki!
 # 计算机网络
 - [计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
 - [计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
+
+### OSI七层协议
+- [OSI七层协议模型、TCP/IP四层模型学习笔记](https://www.cnblogs.com/Robin-YB/p/6668762.html)<br>
+
+### TCP/IP
+[深入浅出TCP/IP协议](https://www.cnblogs.com/onepixel/p/7092302.html)<br>
+
+
+### HTTP
+1. [HTTP协议基础](https://blog.csdn.net/weixin_40288381/article/details/88384375)<br>
+2. [HTTP跨域请求](https://blog.csdn.net/weixin_40288381/article/details/88392253)<br>
+3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
+4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
+5. [Cookie中的Path和Domain属性](https://blog.csdn.net/weixin_40288381/article/details/88930222)<br>
+
+### 网络模型
+- [web优化必须了解的原理之I/o的五种模型和web的三种工作模式](https://blog.51cto.com/litaotao/1289790)<br>
+- [五种IO模型介绍和对比](https://juejin.im/post/5bd32b84f265da0ac962e7c9)<br>
+  - 五种不同的IO模型：阻塞IO，非阻塞IO，IO复用，事件(信号)驱动IO，异步IO，前四种IO属于同步操作，IO的第一阶段不同，第二阶段相同；最后一种IO属于异步操作
+  - 三种Web Server工作方式：Prefork(多进程)，Worker(线程方式)，Event方式
+
+
+
+
+
 //...未完待续
 
 
