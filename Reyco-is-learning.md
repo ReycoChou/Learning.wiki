@@ -299,8 +299,11 @@ Welcome to the Learning wiki!
 # 算法
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
 - [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
-- [快速幂对指数的计算](https://blog.csdn.net/MosBest/article/details/69264953)<br>
 
+### 快速幂
+快速幂故名思意就是快速计算某个数的多少次幂，其事件复杂度 O(log₂N),与暴力计算的O(N)相比效率有了极大的提高
+- [快速幂对指数的计算](https://blog.csdn.net/MosBest/article/details/69264953)<br>
+- [快速幂原理解释](https://blog.csdn.net/qq_30062589/article/details/79894098)<br>
 //...未完待续
 
 1. [排序](https://blog.csdn.net/weixin_40288381/article/details/87801460)<br>
