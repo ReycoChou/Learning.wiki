@@ -312,7 +312,7 @@
 - [LinkedList，ConcurrentLinkedQueue，LinkedBlockingQueue对比分析](https://www.cnblogs.com/mantu/p/5802393.html)<br>
 
 - 循环队列
-  front指向头元素，rear指向尾元素<br>
+  front指向队头元素，rear指向队尾元素的**下一个**<br>
   - 队列空的条件：front==rear
   - 队列满的条件：(rear+1)%maxsize==front
   - 入队：(rear+1)%QueueSize
