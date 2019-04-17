@@ -314,7 +314,10 @@
   front指向头元素，rear指向尾元素<br>
   - 队列空的条件：front==rear
   - 队列满的条件：(rear+1)%maxsize==front
-  - 队列中元素的个数: (rear-front+maxsize)%maxsize
+  循环队列一般有两种形式，一种是队首前一位或者队尾后一位不存储元素，仅用来方便判断队列是空还是满;另一种是队首队尾指向位置存储元素没充分利用空间
+  
+  - 针对第一种情况：队列中元素的个数: (rear-front+maxsize)%maxsize
+  - 针对第二种情况：队列中元素的个数：(rear-front+1+maxsize)%maxsize 
 
 ### 树
 
