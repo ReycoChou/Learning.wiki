@@ -320,6 +320,8 @@
   
   - 针对第一种情况：队列中元素的个数: (rear-front+maxsize)%maxsize
   - 针对第二种情况：队列中元素的个数：(rear-front+1+maxsize)%maxsize 
+  
+  循环队列可以解决"假溢出"问题，但是仍然存在空间溢出问题(真溢出)
 
 ### 树
 
