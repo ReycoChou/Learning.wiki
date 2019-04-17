@@ -1,4 +1,8 @@
-Welcome to the Learning wiki!
+
+# 前言
+本博客是记录ReycoChou(周鑫)后台学习之路上的积累，热爱Coding，希望能在这条路上越走越远。<br>
+记于2019.4.17
+ 
 # Java基础
 - [Java面试基础知识总结](https://blog.csdn.net/weixin_40288381/article/details/88958993)<br>
 - [多态](https://www.nowcoder.com/profile/531621328/note/detail/343125?noteType=0)<br>
