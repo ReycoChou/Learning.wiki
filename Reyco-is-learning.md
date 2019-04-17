@@ -322,7 +322,7 @@
 - [Java map 详解 - 用法、遍历、排序、常用API等](https://baike.xsoftlab.net/view/250.html)<br>
 ### 堆
 堆又为优先级队列，其并不是由队列实现的，是通过数组构造的。
-- [堆的实现](https://mp.csdn.net/mdeditor/89206643#)<br>
+- [堆的实现](https://blog.csdn.net/weixin_40288381/article/details/89206643)<br>
 
 ### 栈
 - [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
