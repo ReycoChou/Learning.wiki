@@ -304,6 +304,7 @@
 - [Stack的实现](https://blog.csdn.net/javazejian/article/details/53362993)<br>
 ### 队列
 - [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
+- [基于链表实现的队列](https://blog.csdn.net/linzhiqiang0316/article/details/51581870)<br>
 - [Java中队列](https://www.cnblogs.com/lemon-flm/p/7877898.html)<br>
   - 非阻塞队列：ConcurrentLinkedQueue(无界线程安全)，采用CAS机制（compareAndSwapObject原子操作）
   - 阻塞队列：ArrayBlockingQueue(有界)、LinkedBlockingQueue（无界）、DelayQueue、PriorityBlockingQueue，采用锁机制；使用 ReentrantLock 锁
