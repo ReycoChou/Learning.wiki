@@ -20,6 +20,8 @@ Welcome to the Learning wiki!
 - [集合框架必问面试题](https://blog.csdn.net/weixin_40288381/article/details/88962864)<br>
 - [Java集合框架常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88969702)<br>
 
+
+
 #### Reyco的死磕容器源码系列(略显粗糙)
 1. [死磕List](https://blog.csdn.net/weixin_40288381/article/details/86929446)<br>
 2. [死磕Vector](https://blog.csdn.net/weixin_40288381/article/details/86917212)<br>
@@ -284,9 +286,18 @@ Welcome to the Learning wiki!
 
 # 数据结构
 
+### 集合
+- [Java Set集合的详解](https://blog.csdn.net/qq_33642117/article/details/52040345)<br>
+
+### 链表和数组
+- [Java集合详解--什么是List](https://blog.csdn.net/wz249863091/article/details/52853360)<br>
+
+### 字典
+- [Java map 详解 - 用法、遍历、排序、常用API等](https://baike.xsoftlab.net/view/250.html)<br>
 
 ### 栈
-
+- [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
+- [Stack的实现](https://blog.csdn.net/javazejian/article/details/53362993)<br>
 ### 队列
 - [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
 - [Java中队列](https://www.cnblogs.com/lemon-flm/p/7877898.html)<br>
