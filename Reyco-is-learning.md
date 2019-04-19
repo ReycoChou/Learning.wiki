@@ -487,7 +487,7 @@
 - [后端程序员必备的Linux基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976819)<br>
 - [浅谈Linux](https://blog.csdn.net/weixin_40288381/article/details/88626185)<br>
 - [Shell编程入门](https://blog.csdn.net/weixin_40288381/article/details/88989574)<br>
-
+- [VMware workstation 虚拟机兼容性问题](https://blog.csdn.net/yumushui/article/details/45039063)<br>
 # 版本管理工具
 
 ### Maven
