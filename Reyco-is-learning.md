@@ -489,6 +489,10 @@
 - [Shell编程入门](https://blog.csdn.net/weixin_40288381/article/details/88989574)<br>
 - [VMware workstation 虚拟机兼容性问题](https://blog.csdn.net/yumushui/article/details/45039063)<br>
 - [Vmware虚拟机网络配置(固定IP)-Nat模式配置](https://www.jianshu.com/p/6fdbba039d79)<br>
+- [CentOS7下关闭防火墙](https://www.cnblogs.com/zhangzhibin/p/6231870.html)<br>
+- [Linux修改hostname的几种方式](https://blog.csdn.net/qq_42822962/article/details/85340312)<br>
+
+
 # 版本管理工具
 
 ### Maven
