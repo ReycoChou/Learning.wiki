@@ -491,8 +491,8 @@
 - [Vmware虚拟机网络配置(固定IP)-Nat模式配置](https://www.jianshu.com/p/6fdbba039d79)<br>
 - [CentOS7下关闭防火墙](https://www.cnblogs.com/zhangzhibin/p/6231870.html)<br>
 - [Linux修改hostname的几种方式](https://blog.csdn.net/qq_42822962/article/details/85340312)<br>
-
-
+- [Linux下安装Jdk](https://www.jianshu.com/p/9b987388a518)<br>
+- [在 Linux 上安装 IntelliJ IDEA](https://blog.csdn.net/dancing_power/article/details/56721527)<br>
 # 版本管理工具
 
 ### Maven
