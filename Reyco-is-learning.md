@@ -54,6 +54,7 @@
 
 # Web基础
 - [J2EE基础知识](https://blog.csdn.net/weixin_40288381/article/details/88959515)<br>
+- [防止表单重复提交的解决方案](https://blog.csdn.net/weixin_40288381/article/details/89643546)<br>
 
 ### Servlet及Jsp
 //...未完待续
