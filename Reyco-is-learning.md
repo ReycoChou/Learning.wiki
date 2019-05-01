@@ -480,6 +480,20 @@
 
 # Docker
 
+### Docker环境的搭建
+Linux下安装Docker需要内核为3.10以上
+- [Centos6内核版本2.6升级到3.10以上](https://www.jianshu.com/p/33f07a560157)<br>
+详细流程：
+1. yum install -y epel-release
+2. yum install -y docker-io
+3. 安装后的配置文件： /etc/sysconfig/docker
+   添加以下内容：
+   - DOCKER_CERT_PATH=/etc/docker
+   - DOCKER_NOWARN_KERNEL_VERSION=1
+4. 启动Docker的后台服务
+5. docker version验证        
+
+
 
 # Dubbo
 
