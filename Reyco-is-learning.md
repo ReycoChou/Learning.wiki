@@ -316,7 +316,7 @@
 
 ### 数组
 - [Java数组详解](https://blog.csdn.net/oguro/article/details/52971487)<br>
-
+- [数组典型案例](https://blog.csdn.net/weixin_40288381/article/details/89893752)<br>
 
 ### 集合
 - [Java Set集合的详解](https://blog.csdn.net/qq_33642117/article/details/52040345)<br>
