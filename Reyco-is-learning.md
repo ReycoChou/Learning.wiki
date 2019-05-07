@@ -385,6 +385,8 @@
 
 # 算法
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
+- [算法课后题答案](https://wenku.baidu.com/view/eb139328ddccda38376baf7c.html)<br>
+- [算法课后题答案整理版](https://zhangjia.io/645.html)<br>
 - [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
 ![常用排序算法](https://uploadfiles.nowcoder.com/images/20190318/242025553_1552900435450_E70A7C7F55EE4951924DEBF98CC9513D)<br>
 - 算法中的稳定性是指元素间在排序的同时相对位置是否发生改变，发生改变则不稳定。
