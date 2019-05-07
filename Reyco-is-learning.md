@@ -401,12 +401,17 @@
 在最理想的情况下，即划分可以使得每次分到n/2 的两个序列，复杂度为O(nlogn)
 ### 堆排序
 无论什么情况都是o（nlogn），当然还有建堆的时间o（n），所以为n+nlogn
+### 其他
+- [负数求余（模）](https://blog.csdn.net/fstar_/article/details/70952756)<br>
+
 
 ### 快速幂
 快速幂故名思意就是快速计算某个数的多少次幂，其事件复杂度 O(log₂N),与暴力计算的O(N)相比效率有了极大的提高
 - [快速幂对指数的计算](https://blog.csdn.net/MosBest/article/details/69264953)<br>
 - [快速幂原理解释](https://blog.csdn.net/qq_30062589/article/details/79894098)<br>
 //...未完待续
+
+
 
 1. [排序](https://blog.csdn.net/weixin_40288381/article/details/87801460)<br>
 2. [递归行为的实质](https://blog.csdn.net/weixin_40288381/article/details/87865014)<br>
