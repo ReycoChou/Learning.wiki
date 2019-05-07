@@ -402,7 +402,7 @@
 ### 堆排序
 无论什么情况都是o（nlogn），当然还有建堆的时间o（n），所以为n+nlogn
 ### 其他
-- [负数求余（模）](https://blog.csdn.net/fstar_/article/details/70952756)<br>
+- [负数求余（模）](https://www.jianshu.com/p/452c1a5acd31)<br>
 
 
 ### 快速幂
