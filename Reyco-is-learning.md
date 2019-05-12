@@ -335,7 +335,7 @@
   - 当父结点的键值总是大于或等于任何一个子节点的键值时为最大堆。当父结点的键值总是小于或等于任何一个子节点的键值时为最小堆。一般都用数组来表示堆，i结点的父结点下标就为(i – 1) / 2。它的左右子结点下标分别为2 * i + 1和2 * i + 2。如第0个结点左右子结点下标分别为1和2
 
 - [堆的实现](https://blog.csdn.net/weixin_40288381/article/details/89206643)<br>
-- [索引优先队列](https://www.cnblogs.com/sun-haiyu/p/7800121.html)<br>
+- [索引优先队列](https://zhuanlan.zhihu.com/p/35381524)<br>
 ### 栈
 - [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
 - [Stack的实现](https://blog.csdn.net/javazejian/article/details/53362993)<br>
