@@ -399,6 +399,7 @@
 在最理想的情况下，即划分可以使得每次分到n/2 的两个序列，复杂度为O(nlogn)
 ### 堆排序
 无论什么情况都是o（nlogn），当然还有建堆的时间o（n），所以为n+nlogn
+- [堆排序详细讲解](https://zhuanlan.zhihu.com/p/45725214)<br>
 ### 其他
 - [负数求余（模）](https://www.jianshu.com/p/452c1a5acd31)<br>
 
