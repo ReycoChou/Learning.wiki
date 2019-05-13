@@ -12,7 +12,7 @@
 - [Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
 - [String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
 - [Java中Comparable和Comparator的区别](http://www.cnblogs.com/skywang12345/p/3324788.html)<br>
-- [关于比较器中升序/降序的记忆方法,默认升序](https://blog.csdn.net/u013066244/article/details/78895747)<br>
+- [java comparator 升序、降序、倒序从源码角度理解](https://blog.csdn.net/u013066244/article/details/78997869)<br>
 
 
 ### IO
