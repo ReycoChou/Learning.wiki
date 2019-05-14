@@ -12,6 +12,7 @@
 - [Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
 - [String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
 - [Java中Comparable和Comparator的区别](http://www.cnblogs.com/skywang12345/p/3324788.html)<br>
+- [comparable接口及compareTo返回值所决定的升序降序问题](https://blog.csdn.net/In_memory_of_CHEN/article/details/73476787)<br>
 - [java comparator 升序、降序、倒序从源码角度理解](https://blog.csdn.net/u013066244/article/details/78997869)<br>
 - [理解String中的CompareTo](https://chenfeng0104.iteye.com/blog/409754)<br>
 - [Java Scanner用法详解](https://blog.csdn.net/gongxifacai_believe/article/details/54933287)<br>
