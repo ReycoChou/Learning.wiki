@@ -562,7 +562,7 @@ Linux下安装Docker需要内核为3.10以上
 PowerDesiger连接数据库会方便很多，可以逆向工程生成PDM。
 连接数据库时容易存在的问题，我们网络上找到的PowerDesigner版本大多是32位的，而数据库通常是64位的，这样会造成不兼容问题。如果不是特别想使用这个功能，建议简单导出sql就好了。
 - [PowerDesigner如何连接数据库](https://blog.csdn.net/CodeMonkey_King/article/details/53263597)<br>
-
+- [IDEA快捷键速查](https://stamen.iteye.com/blog/1543487)<br>
 
 
 
