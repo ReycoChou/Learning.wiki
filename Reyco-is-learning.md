@@ -391,6 +391,7 @@
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
 - [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
 ![常用排序算法](https://uploadfiles.nowcoder.com/images/20190318/242025553_1552900435450_E70A7C7F55EE4951924DEBF98CC9513D)<br>
+[透彻理解KMP](https://blog.csdn.net/v_july_v/article/details/7041827)<br>
 - 算法中的稳定性是指元素间在排序的同时相对位置是否发生改变，发生改变则不稳定。
 - 不稳定算法："快些选队" 
    - 快速排序
