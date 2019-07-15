@@ -215,7 +215,7 @@
 5. [索引失效](https://blog.csdn.net/weixin_40288381/article/details/87948501)<br>
 6. [查询截取分析](https://blog.csdn.net/weixin_40288381/article/details/87950603)<br>
 7. [数据库锁](https://blog.csdn.net/weixin_40288381/article/details/87971418)<br>
-
+8. [MySQL索引好文章](https://uule.iteye.com/blog/2429508)<br>
 #### 索引的数据结构详解
 
 //...未完待续
