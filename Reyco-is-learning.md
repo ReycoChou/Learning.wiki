@@ -392,7 +392,8 @@
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
 - [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
 ![常用排序算法](https://uploadfiles.nowcoder.com/images/20190318/242025553_1552900435450_E70A7C7F55EE4951924DEBF98CC9513D)<br>
-[透彻理解KMP](https://blog.csdn.net/v_july_v/article/details/7041827)<br>
+- [透彻理解KMP](https://blog.csdn.net/v_july_v/article/details/7041827)<br>
+- [KMP](https://www.cnblogs.com/grandyang/p/6992403.html)<br>
 - 算法中的稳定性是指元素间在排序的同时相对位置是否发生改变，发生改变则不稳定。
 - 不稳定算法："快些选队" 
    - 快速排序
@@ -408,7 +409,8 @@
 - [堆排序详细讲解](https://zhuanlan.zhihu.com/p/45725214)<br>
 ### 其他
 - [负数求余（模）](https://www.jianshu.com/p/452c1a5acd31)<br>
-
+### 二分搜索
+- [二分搜索小结](https://www.cnblogs.com/grandyang/p/6854825.html)<br>
 
 ### 快速幂
 快速幂故名思意就是快速计算某个数的多少次幂，其事件复杂度 O(log₂N),与暴力计算的O(N)相比效率有了极大的提高
