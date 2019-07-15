@@ -225,6 +225,7 @@
 ### Redis
 
 - [Redis面试](https://blog.csdn.net/weixin_40288381/article/details/88991054)<br>
+- [Redis面试后续](https://blog.csdn.net/u010416101/article/details/79690404)<br>
 #### Redis入门
 1. [NoSql入门概述](https://blog.csdn.net/weixin_40288381/article/details/88073545)<br>
 2. [初探Redis](https://blog.csdn.net/weixin_40288381/article/details/88077620)<br>
