@@ -570,7 +570,9 @@ PowerDesiger连接数据库会方便很多，可以逆向工程生成PDM。
 
 
 
-
+# 面试
+## 面经
+- [面试简历如何套路化](https://www.nowcoder.com/discuss/205836?type=9)<br>
 
 
 
