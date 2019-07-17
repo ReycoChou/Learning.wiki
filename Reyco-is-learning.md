@@ -91,9 +91,7 @@
 ### 网络模型
 - [web优化必须了解的原理之I/o的五种模型和web的三种工作模式](https://blog.51cto.com/litaotao/1289790)<br>
 - [五种IO模型介绍和对比](https://juejin.im/post/5bd32b84f265da0ac962e7c9)<br>
-  - 五种不同的IO模型：阻塞IO，非阻塞IO，IO复用，事件(信号)驱动IO，异步IO，前四种IO属于同步操作，IO的第一阶段不同，第二阶段相同；最后一种IO属于异步操作
-  - 三种Web Server工作方式：Prefork(多进程)，Worker(线程方式)，Event方式
-
+- [如何给女朋友解释什么是Linux的五种IO模型？](https://mp.weixin.qq.com/s?__biz=Mzg3MjA4MTExMw==&mid=2247484746&idx=1&sn=c0a7f9129d780786cabfcac0a8aa6bb7&source=41#wechat_redirect)<br>
 
 
 
