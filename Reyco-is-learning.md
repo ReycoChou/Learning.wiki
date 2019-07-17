@@ -12,8 +12,7 @@
 - [Java中参数的传递](https://blog.csdn.net/weixin_40288381/article/details/87798960)
 - [String和StringBuffer，StringBuilder的区别](https://blog.csdn.net/weixin_40288381/article/details/88357755)<br>
 - [Java中Comparable和Comparator的区别](http://www.cnblogs.com/skywang12345/p/3324788.html)<br>
-- [comparable接口及compareTo返回值所决定的升序降序问题](https://blog.csdn.net/In_memory_of_CHEN/article/details/73476787)<br>
-- [java comparator 升序、降序、倒序从源码角度理解](https://blog.csdn.net/u013066244/article/details/78997869)<br>
+- [java 自定义排序【Comparator升序降序的记法】](https://blog.csdn.net/u013066244/article/details/78895747)<br>
 - [理解String中的CompareTo](https://chenfeng0104.iteye.com/blog/409754)<br>
 - [Java Scanner用法详解](https://blog.csdn.net/gongxifacai_believe/article/details/54933287)<br>
 
@@ -21,7 +20,6 @@
 - [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
 - [初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
 - [IO的进阶知识](https://blog.csdn.net/weixin_40288381/article/details/88599473)
-#### NIO相关知识
 
 
 ### 容器
@@ -62,10 +60,6 @@
 
 ### Servlet及Jsp
 //...未完待续
-
-
-
-
 
 ### JSON
 - [Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
@@ -116,9 +110,6 @@
 
 ### 缓存
 - [缓存和伪共享问题](https://blog.csdn.net/weixin_40288381/article/details/89311425)<br>
-
-
-
 
 
 ### 消息队列
@@ -184,30 +175,14 @@
 9. [ThreadPoolExecutor](https://blog.csdn.net/weixin_40288381/article/details/88322659)<br>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # 数据库及非关系型数据库
-
-
 
 ### MySQL
 
 - [事务ACID与隔离级别](https://blog.csdn.net/weixin_40288381/article/details/88298022)<br>
 - [MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
 - [变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
-
+- [数据库范式](https://blog.csdn.net/weixin_40288381/article/details/96378737)<br>
 //...未完待续
 
 #### MySQL优化
@@ -218,14 +193,16 @@
 5. [索引失效](https://blog.csdn.net/weixin_40288381/article/details/87948501)<br>
 6. [查询截取分析](https://blog.csdn.net/weixin_40288381/article/details/87950603)<br>
 7. [数据库锁](https://blog.csdn.net/weixin_40288381/article/details/87971418)<br>
-8. [MySQL索引好文章](https://uule.iteye.com/blog/2429508)<br>
+8. [MySQL架构设计](https://blog.csdn.net/weixin_40288381/article/details/96387493)<br>
 
 #### 索引的数据结构详解
+- [索引及其不同引擎对应的实现](https://blog.csdn.net/weixin_40288381/article/details/96383156)<b>
 
-#### MySQL主从复制
-//...未完待续
-
-
+#### MySQL集群
+- [MySQL主从复制](https://blog.csdn.net/weixin_40288381/article/details/96379622)<br>
+- [MyCAT](https://blog.csdn.net/weixin_40288381/article/details/96381170)<br>
+#### 其他
+- [电商项目中的数据库](https://blog.csdn.net/weixin_40288381/article/details/96389237)<br>
 
 ### Redis
 
