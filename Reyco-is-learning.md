@@ -22,7 +22,7 @@
 - [初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
 - [IO的进阶知识](https://blog.csdn.net/weixin_40288381/article/details/88599473)
 #### NIO相关知识
-- [NIO](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
+
 
 ### 容器
 - [集合框架必问面试题](https://blog.csdn.net/weixin_40288381/article/details/88962864)<br>
@@ -90,13 +90,26 @@
 
 ### 网络模型
 - [web优化必须了解的原理之I/o的五种模型和web的三种工作模式](https://blog.51cto.com/litaotao/1289790)<br>
+
+
+# 网络编程
+### LinuxIO模型
 - [五种IO模型介绍和对比](https://juejin.im/post/5bd32b84f265da0ac962e7c9)<br>
 - [如何给女朋友解释什么是Linux的五种IO模型？](https://mp.weixin.qq.com/s?__biz=Mzg3MjA4MTExMw==&mid=2247484746&idx=1&sn=c0a7f9129d780786cabfcac0a8aa6bb7&source=41#wechat_redirect)<br>
 
+### Java中的IO模型
+- [NIO的基础知识](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
+- [BIO、NIO、AIO之间去对比、](https://github.com/Snailclimb/JavaGuide/blob/master/docs/java/BIO-NIO-AIO.md)<br>
+
+### Socket
+如何理解Socket呢？网络上的两个程序通过一个双向的通信连接实现数据的交换，这个连接的一端称为一个socket，另一端为ServerSocket
+1. [初探Socket](https://blog.csdn.net/weixin_40288381/article/details/88605190)<br>
+2. [Socket-UDP](https://blog.csdn.net/weixin_40288381/article/details/88613774)<br>
+3. [Socket-TCP](https://blog.csdn.net/weixin_40288381/article/details/88617363)<br>
 
 
 
-//...未完待续
+
 
 
 # 计算机原理
@@ -106,12 +119,6 @@
 
 
 
-# 网络编程
-
-### Socket
-1. [初探Socket](https://blog.csdn.net/weixin_40288381/article/details/88605190)<br>
-2. [Socket-UDP](https://blog.csdn.net/weixin_40288381/article/details/88613774)<br>
-3. [Socket-TCP](https://blog.csdn.net/weixin_40288381/article/details/88617363)<br>
 
 
 ### 消息队列
@@ -201,8 +208,6 @@
 - [MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
 - [变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
 
-##### MySQL引擎
-
 //...未完待续
 
 #### MySQL优化
@@ -214,8 +219,10 @@
 6. [查询截取分析](https://blog.csdn.net/weixin_40288381/article/details/87950603)<br>
 7. [数据库锁](https://blog.csdn.net/weixin_40288381/article/details/87971418)<br>
 8. [MySQL索引好文章](https://uule.iteye.com/blog/2429508)<br>
+
 #### 索引的数据结构详解
 
+#### MySQL主从复制
 //...未完待续
 
 
