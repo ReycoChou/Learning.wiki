@@ -16,6 +16,12 @@
 - [理解String中的CompareTo](https://chenfeng0104.iteye.com/blog/409754)<br>
 - [Java Scanner用法详解](https://blog.csdn.net/gongxifacai_believe/article/details/54933287)<br>
 
+
+### JVM
+- [jvm那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96389444)<br>
+- [深入ClassLoader-JVM类加载器](https://blog.csdn.net/weixin_40288381/article/details/87559408)<br>
+- [深入ClassLoader-JVM类加载器](https://blog.csdn.net/weixin_40288381/article/details/87539975)<br>
+
 ### IO
 - [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
 - [初探IO](https://blog.csdn.net/weixin_40288381/article/details/88597276)<br>
@@ -63,6 +69,9 @@
 
 ### JSON
 - [Java下利用Jackson进行JSON解析和反序列化](https://blog.csdn.net/weixin_40288381/article/details/88929271)<br>
+
+### XML
+- [xml那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96390903)<br>
 
 # 计算机网络
 - [计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
@@ -278,27 +287,7 @@
 
 # 数据结构
 
-- 数据结构=逻辑结构(线性/非线性)+存储结构(顺序，链式，索引，散列)
-  - 逻辑结构：数据元素间抽象化的相互关系
-  - 存储结构：在计算机存储器中的存储形式
-- **逻辑结构的分类-线性结构/非线性结构**
-- 逻辑结构的四种基本形态：
-  - 数据元素间没有任何关系-集合
-  - 数据元素间有线性关系- 线性结构（所谓线性关系：除第一个元素外，其他元素有且只有一个前驱；除最后一个元素外，其他元素有且只有一个后继！）
-  - 数据元素间有层次关系——树结构
-  - 数据元素间有网状关系——图结构
-常用的线性结构：线性表、栈、队列、双队列、数组、串
-常用的非线性结构：二维数组、多维数组、树（二叉树等）、图、广义表
 
-- **存储结构分类**
-  -  顺序存储结构：把逻辑上相邻的节点存储在物理位置上相邻的存储单元中，结点之间的逻辑关系由存储单元的邻接关系来体现
-     - 优点:可实现对结点的随机存取
-     - 缺点:不便于修改，对结点的插入、删除运算时，可能要移动一系列的结点，效率较低
-  -  链式存储结构：把逻辑上相邻的节点存储在物理位置上相邻的存储单元中，结点之间的逻辑关系由存储单元的邻接关系来体现
-     - 优点：比顺序存储结构的存储密度小，逻辑上相邻的节点物理上不必相邻，插入、删除灵活 (不必移动节点，只要改变节点中的指针)缺点：查找结点时链式存储要比顺序存储慢
-  -  索引存储：除建立存储结点信息外，还建立附加的索引表来标识结点的地址
-  -  散列存储：根据结点的关键字直接计算出该结点的存储地址
-### 广义表
 
 
 ### 数组
@@ -350,7 +339,7 @@
   循环队列可以解决"假溢出"问题，但是仍然存在空间溢出问题(真溢出)
 
 ### 树
-
+- [树的那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96391642)<br>
 #### 二叉树
 - [二叉树的基本实现](https://blog.csdn.net/weixin_40288381/article/details/89344491)<br>
 
@@ -410,11 +399,6 @@
 
 
 
-# JVM
-
-### 类加载
-1. [类的加载过程](https://blog.csdn.net/weixin_40288381/article/details/87539975)<br>
-2. [JVM类加载器](https://blog.csdn.net/weixin_40288381/article/details/87559408)<br>
 
 
 # Spring
