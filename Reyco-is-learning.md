@@ -91,18 +91,14 @@
 4. [HTTP数据协商](https://blog.csdn.net/weixin_40288381/article/details/88414209)<br>
 5. [Cookie中的Path和Domain属性](https://blog.csdn.net/weixin_40288381/article/details/88930222)<br>
 
-### 网络模型
-- [web优化必须了解的原理之I/o的五种模型和web的三种工作模式](https://blog.51cto.com/litaotao/1289790)<br>
-
-
 # 网络编程
-### LinuxIO模型
+### Linux中的IO模型
 - [五种IO模型介绍和对比](https://juejin.im/post/5bd32b84f265da0ac962e7c9)<br>
 - [如何给女朋友解释什么是Linux的五种IO模型？](https://mp.weixin.qq.com/s?__biz=Mzg3MjA4MTExMw==&mid=2247484746&idx=1&sn=c0a7f9129d780786cabfcac0a8aa6bb7&source=41#wechat_redirect)<br>
 
 ### Java中的IO模型
 - [NIO的基础知识](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
-- [BIO、NIO、AIO之间去对比、](https://github.com/Snailclimb/JavaGuide/blob/master/docs/java/BIO-NIO-AIO.md)<br>
+- [BIO、NIO、AIO之间的对比](https://github.com/Snailclimb/JavaGuide/blob/master/docs/java/BIO-NIO-AIO.md)<br>
 
 ### Socket
 如何理解Socket呢？网络上的两个程序通过一个双向的通信连接实现数据的交换，这个连接的一端称为一个socket，另一端为ServerSocket
@@ -122,11 +118,7 @@
 ### 缓存
 - [缓存和伪共享问题](https://blog.csdn.net/weixin_40288381/article/details/89311425)<br>
 
-
-### 消息队列
-//...未完待续<br>
-- [来自知乎-关于消息队列的介绍](https://zhuanlan.zhihu.com/p/52773169)<br>
-- [ActiveMQ](https://blog.csdn.net/weixin_40288381/article/details/88761147)<br>
+### 线程
 
 
 # 设计模式
@@ -139,7 +131,6 @@
 7. [装饰者模式](https://blog.csdn.net/weixin_40288381/article/details/88315312)<br>
 8. [适配器模式](https://blog.csdn.net/weixin_40288381/article/details/88338824)<br>
 9. [责任链模式](https://blog.csdn.net/weixin_40288381/article/details/88733294)<br>
-
 
 
 # 多线程并发
@@ -194,7 +185,7 @@
 - [MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
 - [变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
 - [数据库范式](https://blog.csdn.net/weixin_40288381/article/details/96378737)<br>
-//...未完待续
+
 
 #### MySQL优化
 1. [架构简介及JOIN理论](https://blog.csdn.net/weixin_40288381/article/details/87916108)<br>
@@ -233,9 +224,6 @@
 #### Redis分布式
 - [Redis分布式入门](https://blog.csdn.net/weixin_40288381/article/details/88935920)<br>
 - [Redis分布式锁](https://blog.csdn.net/weixin_40288381/article/details/88991275)<br>
-
-
-
 
 ### Web Server
 #### Nginx
@@ -292,12 +280,6 @@
 - [Java map 详解 - 用法、遍历、排序、常用API等](https://baike.xsoftlab.net/view/250.html)<br>
 ### 堆
 堆又为优先级队列，其并不是由队列实现的，是通过数组构造的。
-堆一般为二叉堆，二叉堆是完全二叉树或者是近似完全二叉树
-- 二叉堆满足特性：
-  - 父结点的键总是大于或小于(小于或等于)任何一个子结点的键值，左右孩子大小没关系
-  - 每一个结点的左子树和右子树都是一个二叉堆（都是最大堆或最小堆)
-  - 当父结点的键值总是大于或等于任何一个子节点的键值时为最大堆。当父结点的键值总是小于或等于任何一个子节点的键值时为最小堆。一般都用数组来表示堆，i结点的父结点下标就为(i – 1) / 2。它的左右子结点下标分别为2 * i + 1和2 * i + 2。如第0个结点左右子结点下标分别为1和2
-
 - [堆的实现](https://blog.csdn.net/weixin_40288381/article/details/89206643)<br>
 - [索引优先队列](https://zhuanlan.zhihu.com/p/35381524)<br>
 ### 栈
@@ -313,19 +295,6 @@
   - 阻塞队列：ArrayBlockingQueue(有界)、LinkedBlockingQueue（无界）、DelayQueue、PriorityBlockingQueue，采用锁机制；使用 ReentrantLock 锁
 
 - [LinkedList，ConcurrentLinkedQueue，LinkedBlockingQueue对比分析](https://www.cnblogs.com/mantu/p/5802393.html)<br>
-
-- 循环队列
-  front指向队头元素，rear指向队尾元素的**下一个**<br>
-  - 队列空的条件：front==rear
-  - 队列满的条件：(rear+1)%maxsize==front
-  - 入队：(rear+1)%QueueSize
-  - 出队：(front+1)%QueueSize
-  循环队列一般有两种形式，一种是队首前一位或者队尾后一位不存储元素，仅用来方便判断队列是空还是满;另一种是队首队尾指向位置存储元素没充分利用空间
-  
-  - 针对第一种情况：队列中元素的个数: (rear-front+maxsize)%maxsize
-  - 针对第二种情况：队列中元素的个数：(rear-front+1+maxsize)%maxsize 
-  
-  循环队列可以解决"假溢出"问题，但是仍然存在空间溢出问题(真溢出)
 
 ### 树
 - [树的那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96391642)<br>
@@ -352,14 +321,7 @@
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
 - [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
 ![常用排序算法](https://uploadfiles.nowcoder.com/images/20190318/242025553_1552900435450_E70A7C7F55EE4951924DEBF98CC9513D)<br>
-- [透彻理解KMP](https://blog.csdn.net/v_july_v/article/details/7041827)<br>
-- [KMP](https://www.cnblogs.com/grandyang/p/6992403.html)<br>
-- 算法中的稳定性是指元素间在排序的同时相对位置是否发生改变，发生改变则不稳定。
-- 不稳定算法："快些选队" 
-   - 快速排序
-   - 希尔排序
-   - 选择排序
-   - 堆排序
+- [透彻理解KMP](https://www.cnblogs.com/grandyang/p/6992403.html)<br>
 
 
 ### 快速排序
@@ -376,7 +338,7 @@
 快速幂故名思意就是快速计算某个数的多少次幂，其事件复杂度 O(log₂N),与暴力计算的O(N)相比效率有了极大的提高
 - [快速幂对指数的计算](https://blog.csdn.net/MosBest/article/details/69264953)<br>
 - [快速幂原理解释](https://blog.csdn.net/qq_30062589/article/details/79894098)<br>
-//...未完待续
+
 
 
 
@@ -385,8 +347,6 @@
 3. [归并排序解决小和问题](https://blog.csdn.net/weixin_40288381/article/details/87865551)<br>
 4. [最优算法下界](https://blog.csdn.net/weixin_40288381/article/details/89893943)<br>
 5. [希尔排序](https://blog.csdn.net/MoreWindows/article/details/6668714)<br>
-
-
 
 
 
@@ -444,10 +404,6 @@
 ### SpringBoot入门
 1. [初探SpringBoot](https://blog.csdn.net/weixin_40288381/article/details/88768203)<br>
 2. [日志](https://blog.csdn.net/weixin_40288381/article/details/88773799)<br>
-//...未完待续
-
-# SpringCloud
-
 //...未完待续
 
 
