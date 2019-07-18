@@ -268,17 +268,6 @@
 - [Guava缓存](https://coderxing.gitbooks.io/architecture-evolution/di-er-pian-ff1a-feng-kuang-yuan-shi-ren/42-xing-neng-zhi-ben-di-huan-cun/421-ying-yong-ceng-ben-di-huan-cun/4213-guava-cache.html)<br>
 - [Nginx本地缓存](https://coderxing.gitbooks.io/architecture-evolution/di-er-pian-ff1a-feng-kuang-yuan-shi-ren/42-xing-neng-zhi-ben-di-huan-cun/422-fu-wu-duan-ben-di-huan-cun/nginx-ben-di-huan-cun.html)<br>
 
-#### 客户端缓存
-//TODO
-
-#### 服务端缓存
-##### Web缓存
-//TODO
-
-##### Memcacheed
-
-
-
 
 
 
@@ -316,6 +305,7 @@
 - [Stack的实现](https://blog.csdn.net/javazejian/article/details/53362993)<br>
 - [堆排序算法之初始堆建立总结](https://blog.csdn.net/u011240016/article/details/53428489/)<br>
 ### 队列
+- [栈和队列](https://blog.csdn.net/weixin_40288381/article/details/96424403)<br>
 - [栈和队列的数组实现](https://blog.csdn.net/weixin_40288381/article/details/89218509)<br>
 - [基于链表实现的队列](https://blog.csdn.net/linzhiqiang0316/article/details/51581870)<br>
 - [Java中队列](https://www.cnblogs.com/lemon-flm/p/7877898.html)<br>
