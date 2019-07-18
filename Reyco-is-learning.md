@@ -167,15 +167,16 @@
 11. [多线程Worker Thread设计模式](https://blog.csdn.net/weixin_40288381/article/details/87483140)<br>
 
 ### JUC
-1. [初试JUC](https://blog.csdn.net/weixin_40288381/article/details/88239765)<br>
-2. [Atomic和CAS](https://blog.csdn.net/weixin_40288381/article/details/87632184)<br>
-3. [从CountDownLatch学习AQS](https://blog.csdn.net/weixin_40288381/article/details/87693470)<br>
-4. [深入剖析AQS](https://blog.csdn.net/weixin_40288381/article/details/87706779)<br>
-5. [ReentrantLock](https://blog.csdn.net/weixin_40288381/article/details/88244788)<br>
-6. [ReentrantReadWriteLock](https://blog.csdn.net/weixin_40288381/article/details/88294234)<br>
-7. [Semaphore信号量](https://blog.csdn.net/weixin_40288381/article/details/88311335)<br>
-8. [Executors框架](https://blog.csdn.net/weixin_40288381/article/details/88321741)<br>
-9. [ThreadPoolExecutor](https://blog.csdn.net/weixin_40288381/article/details/88322659)<br>
+- [初试JUC](https://blog.csdn.net/weixin_40288381/article/details/88239765)<br>
+- [Atomic和CAS](https://blog.csdn.net/weixin_40288381/article/details/87632184)<br>
+- [从CountDownLatch学习AQS](https://blog.csdn.net/weixin_40288381/article/details/87693470)<br>
+- [深入剖析AQS](https://blog.csdn.net/weixin_40288381/article/details/87706779)<br>
+- [ReentrantLock](https://blog.csdn.net/weixin_40288381/article/details/88244788)<br>
+- [ReentrantReadWriteLock](https://blog.csdn.net/weixin_40288381/article/details/88294234)<br>
+- [Semaphore信号量](https://blog.csdn.net/weixin_40288381/article/details/88311335)<br>
+- [Executors框架](https://blog.csdn.net/weixin_40288381/article/details/88321741)<br>
+- [Java-concurrent之ExecutorService](https://blog.csdn.net/lqzkcx3/article/details/82712721)<br>
+- [ThreadPoolExecutor](https://blog.csdn.net/weixin_40288381/article/details/88322659)<br>
 
 
 # 数据库及非关系型数据库
