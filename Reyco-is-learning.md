@@ -19,8 +19,8 @@
 
 ### JVM
 - [jvm那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96389444)<br>
-- [深入ClassLoader-JVM类加载器](https://blog.csdn.net/weixin_40288381/article/details/87559408)<br>
-- [深入ClassLoader-JVM类加载器](https://blog.csdn.net/weixin_40288381/article/details/87539975)<br>
+- [深入ClassLoader-JVM类加载器1](https://blog.csdn.net/weixin_40288381/article/details/87559408)<br>
+- [深入ClassLoader-JVM类加载器2](https://blog.csdn.net/weixin_40288381/article/details/87539975)<br>
 
 ### IO
 - [深入了解File类](https://blog.csdn.net/weixin_40288381/article/details/88594048)<br>
