@@ -50,7 +50,7 @@
 
 #### 枚举
 - [深入剖析枚举类](https://blog.csdn.net/weixin_40288381/article/details/86844165)<br>
-
+- [Enum](https://www.hollischuang.com/archives/92)<br>
 #### 异常
 - [异常](https://blog.csdn.net/weixin_40288381/article/details/86830626)<br>
 
@@ -108,7 +108,7 @@
 3. [Socket-TCP](https://blog.csdn.net/weixin_40288381/article/details/88617363)<br>
 
 ### Netty
-
+- [Netty源码学习(复杂)](https://blog.csdn.net/weixin_40288381/article/details/96447908)<br>
 
 
 
