@@ -110,6 +110,9 @@
 ### Netty
 - [Netty源码学习(复杂)](https://blog.csdn.net/weixin_40288381/article/details/96447908)<br>
 
+#### Netty实现
+- [Netty实现简单的HTTP文件服务器](https://www.cnblogs.com/carl10086/p/6185095.html)<br>
+- [Netty实现基本的WebSocket服务端开发](https://blog.csdn.net/fjslovejhl/article/details/12611579)<br>
 
 
 
