@@ -96,6 +96,7 @@
 ### Linux中的IO模型
 - [五种IO模型介绍和对比](https://juejin.im/post/5bd32b84f265da0ac962e7c9)<br>
 - [如何给女朋友解释什么是Linux的五种IO模型？](https://mp.weixin.qq.com/s?__biz=Mzg3MjA4MTExMw==&mid=2247484746&idx=1&sn=c0a7f9129d780786cabfcac0a8aa6bb7&source=41#wechat_redirect)<br>
+- [IO多路复用下三种实现方式的比较](https://www.jianshu.com/p/397449cadc9a)<br>
 
 ### Java中的IO模型
 - [NIO的基础知识](https://blog.csdn.net/weixin_40288381/article/details/88649743)<br>
