@@ -324,6 +324,7 @@
 - [常见散列函数](https://mp.csdn.net/mdeditor/89332704)<br>
 
 # 算法
+- [为什么要刷题以及如何刷题](https://www.1point3acres.com/bbs/thread-289223-1-1.html)<br>
 - [《算法》答案及源码](https://github.com/jimmysuncpt/Algorithms)<br>
 - [数据结构和算法动态可视化](https://visualgo.net/zh)<br>
 ![常用排序算法](https://uploadfiles.nowcoder.com/images/20190318/242025553_1552900435450_E70A7C7F55EE4951924DEBF98CC9513D)<br>
