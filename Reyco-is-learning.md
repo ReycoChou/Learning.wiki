@@ -75,6 +75,7 @@
 - [xml那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96390903)<br>
 
 # 计算机网络
+- [计算机网络基础知识点快速复习手册](https://blog.csdn.net/qqxx6661/article/details/87644588)<br>
 - [快速过一遍计算机网络！](https://mp.weixin.qq.com/s/9CqKL899iCpv0RYeFz7Leg)<br>
 - [计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
 - [计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
@@ -87,6 +88,9 @@
 
 
 ### HTTP
+- [HTTP应知应会知识点复习手册（上）](https://blog.csdn.net/qqxx6661/article/details/87298230)<br>
+- [HTTP应知应会知识点复习手册（下）](https://blog.csdn.net/qqxx6661/article/details/87374948)<br>
+### 学习整理
 1. [HTTP协议基础](https://blog.csdn.net/weixin_40288381/article/details/88384375)<br>
 2. [HTTP跨域请求](https://blog.csdn.net/weixin_40288381/article/details/88392253)<br>
 3. [HTTP缓存](https://blog.csdn.net/weixin_40288381/article/details/88394973)<br>
@@ -129,6 +133,9 @@
 
 
 # 设计模式
+- [快速梳理23种常用的设计模式](https://blog.csdn.net/qqxx6661/article/details/84194122)<br>
+
+### 学习整理
 1. [UML入门](https://blog.csdn.net/weixin_40288381/article/details/87988979)<br>
 2. [单例模式](https://blog.csdn.net/weixin_40288381/article/details/87350275)<br>
 3. [工厂](https://blog.csdn.net/weixin_40288381/article/details/87994948)<br>
@@ -141,6 +148,9 @@
 
 
 # 多线程并发
+- [Java并发知识点快速复习手册（上）](https://blog.csdn.net/qqxx6661/article/details/86726537)<br>
+- [Java并发知识点快速复习手册（下）](https://blog.csdn.net/qqxx6661/article/details/86741122)<br>
+
 
 ### 并发相关基础知识
 1. [synchronized知识](https://blog.csdn.net/weixin_40288381/article/details/86934843)<br>
@@ -215,7 +225,7 @@
 - [电商项目中的数据库](https://blog.csdn.net/weixin_40288381/article/details/96389237)<br>
 
 ### Redis
-
+- [Redis基础知识点面试手册](https://blog.csdn.net/qqxx6661/article/details/83718153)<br>
 - [Redis面试](https://blog.csdn.net/weixin_40288381/article/details/88991054)<br>
 - [Redis面试后续](https://blog.csdn.net/u010416101/article/details/79690404)<br>
 #### Redis入门
@@ -494,6 +504,7 @@ PowerDesiger连接数据库会方便很多，可以逆向工程生成PDM。
 # 面试
 ## 面经
 - [面试简历如何套路化](https://www.nowcoder.com/discuss/205836?type=9)<br>
+- [精选程序员面试常问的逻辑题](https://blog.csdn.net/qqxx6661/article/details/90768960)<br>
 
 
 
