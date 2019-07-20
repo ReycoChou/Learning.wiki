@@ -75,6 +75,7 @@
 - [xml那些事儿](https://blog.csdn.net/weixin_40288381/article/details/96390903)<br>
 
 # 计算机网络
+- [快速过一遍计算机网络！](https://mp.weixin.qq.com/s/9CqKL899iCpv0RYeFz7Leg)<br>
 - [计算机网络基础知识](https://blog.csdn.net/weixin_40288381/article/details/88976638)<br>
 - [计算机网络常见面试题](https://blog.csdn.net/weixin_40288381/article/details/88973297)<br>
 
