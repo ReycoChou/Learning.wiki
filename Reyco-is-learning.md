@@ -150,6 +150,9 @@
 # 多线程并发
 - [Java并发知识点快速复习手册（上）](https://blog.csdn.net/qqxx6661/article/details/86726537)<br>
 - [Java并发知识点快速复习手册（下）](https://blog.csdn.net/qqxx6661/article/details/86741122)<br>
+- [大厂的线程面试](https://juejin.im/post/5b57b81af265da0f4b7a9ae5)<br>
+
+
 
 
 ### 并发相关基础知识
@@ -158,6 +161,7 @@
 3. [happens-before](https://blog.csdn.net/weixin_40288381/article/details/86984473)<br>
 4. [重排序](https://blog.csdn.net/weixin_40288381/article/details/87001632)<br>
 5. [JMM内存模型](https://blog.csdn.net/weixin_40288381/article/details/87006131)<br>
+6. [进程、线程与协程的概念](https://blog.csdn.net/weixin_40288381/article/details/96888099)<br>
 
 ### 入门多线程
 1. [从创建线程开始](https://blog.csdn.net/weixin_40288381/article/details/87099582)<br>
@@ -166,7 +170,7 @@
 4. [线程安全与数据同步](https://blog.csdn.net/weixin_40288381/article/details/87181385)<br>
 5. [捕获线程运行期间的异常](https://blog.csdn.net/weixin_40288381/article/details/87212369)<br>
 6. [自定义线程池](https://blog.csdn.net/weixin_40288381/article/details/87309929)<br>
-
+7. [Java线程池的分析和使用](http://ifeve.com/java-threadpool/)<br>
 
 ### 线程相关设计模式
 
