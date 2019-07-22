@@ -162,7 +162,7 @@
 4. [重排序](https://blog.csdn.net/weixin_40288381/article/details/87001632)<br>
 5. [JMM内存模型](https://blog.csdn.net/weixin_40288381/article/details/87006131)<br>
 6. [进程、线程与协程的概念](https://blog.csdn.net/weixin_40288381/article/details/96888099)<br>
-
+7. [不可不说的Java“锁”事](https://tech.meituan.com/2018/11/15/java-lock.html)<br>
 ### 入门多线程
 1. [从创建线程开始](https://blog.csdn.net/weixin_40288381/article/details/87099582)<br>
 2. [深入理解Thread构造函数](https://blog.csdn.net/weixin_40288381/article/details/87113602)<br>
