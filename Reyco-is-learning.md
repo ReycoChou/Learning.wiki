@@ -46,7 +46,7 @@
 
 #### 容器相关工具类
 - [Collections工具类和Arrays工具类常见方法](https://blog.csdn.net/weixin_40288381/article/details/88960005)<br>
-
+- [ava中的Copy-On-Write容器](http://ifeve.com/java-copy-on-write/)<br>
 
 #### 枚举
 - [深入剖析枚举类](https://blog.csdn.net/weixin_40288381/article/details/86844165)<br>
