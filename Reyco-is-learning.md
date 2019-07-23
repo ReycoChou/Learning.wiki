@@ -145,7 +145,7 @@
 7. [装饰者模式](https://blog.csdn.net/weixin_40288381/article/details/88315312)<br>
 8. [适配器模式](https://blog.csdn.net/weixin_40288381/article/details/88338824)<br>
 9. [责任链模式](https://blog.csdn.net/weixin_40288381/article/details/88733294)<br>
-
+10. [设计模式(行为型)之观察者模式(Observer Pattern)](https://blog.csdn.net/yanbober/article/details/45484749)<br>
 
 # 多线程并发
 - [Java并发知识点快速复习手册（上）](https://blog.csdn.net/qqxx6661/article/details/86726537)<br>
