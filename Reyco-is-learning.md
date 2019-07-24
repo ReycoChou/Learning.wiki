@@ -133,6 +133,7 @@
 
 
 # 设计模式
+- [23种设计模式精讲](https://blog.csdn.net/weixin_40288381/article/details/97102403)<br>
 - [快速梳理23种常用的设计模式](https://blog.csdn.net/qqxx6661/article/details/84194122)<br>
 
 ### 学习整理
