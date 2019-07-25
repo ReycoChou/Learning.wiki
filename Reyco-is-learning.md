@@ -135,7 +135,7 @@
 # 设计模式
 - [23种设计模式精讲](https://blog.csdn.net/weixin_40288381/article/details/97102403)<br>
 - [快速梳理23种常用的设计模式](https://blog.csdn.net/qqxx6661/article/details/84194122)<br>
-
+- [设计模式中聚合和组合--代码中的实现](https://blog.csdn.net/qiumuxia0921/article/details/40626817)<br>
 ### 学习整理
 1. [UML入门](https://blog.csdn.net/weixin_40288381/article/details/87988979)<br>
 2. [单例模式](https://blog.csdn.net/weixin_40288381/article/details/87350275)<br>
@@ -208,7 +208,8 @@
 - [MVCC实现机制](https://blog.csdn.net/weixin_40288381/article/details/88304506)<br>
 - [变量设置相关](https://blog.csdn.net/weixin_40288381/article/details/88880558)<br>
 - [数据库范式](https://blog.csdn.net/weixin_40288381/article/details/96378737)<br>
-
+- [MySQL使用外键实现级联删除与更新的方法](https://www.jb51.net/article/88148.htm)<br>
+- [PowerDesigner外键表级联的设置](https://blog.csdn.net/qq_33339121/article/details/80303999)<br>
 
 #### MySQL优化
 1. [架构简介及JOIN理论](https://blog.csdn.net/weixin_40288381/article/details/87916108)<br>
